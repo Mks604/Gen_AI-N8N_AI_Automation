@@ -4,7 +4,7 @@ import requests
 app = Flask(__name__)
 
 # Your Bot Token (keep this safe)
-BOT_TOKEN = "8494028310:AAG9xBFVv2114N2dskoMzSoxsgVwedKmfIo"
+BOT_TOKEN = "Your Bot Token"
 
 @app.route('/send-message', methods=['POST'])
 def send_message():
